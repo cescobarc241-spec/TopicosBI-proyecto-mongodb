@@ -1,0 +1,30 @@
+{
+  "editores": [
+    { "nombre": "Sudamericana", "pais": "Argentina" },
+    { "nombre": "Secker & Warburg", "pais": "Reino Unido" },
+    { "nombre": "Ballantine Books", "pais": "EE.UU." }
+  ],
+  "libros": [
+    {
+      "titulo": "Cien años de soledad",
+      "autor": "Gabriel García Márquez",
+      "anio": 1967,
+      "categorias": ["novela", "realismo mágico"],
+      "stock": 4
+    },
+    {
+      "titulo": "Don Quijote",
+      "autor": "Cervantes",
+      "anio": 1605,
+      "categorias": ["clásico"],
+      "stock": 2
+    },
+    {
+      "titulo": "La ciudad y los perros",
+      "autor": "Mario Vargas Llosa",
+      "anio": 1963,
+      "categorias": ["novela"],
+      "stock": 3
+    }
+  ]
+}
